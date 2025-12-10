@@ -1,0 +1,23 @@
+# PyTorch with CUDA support
+--extra-index-url https://download.pytorch.org/whl/cu121
+torch>=2.1.0
+torchvision>=0.16.0
+
+# Diffusers for SDXL
+diffusers>=0.21.0
+transformers>=4.35.0
+accelerate>=0.24.0
+safetensors>=0.4.0
+
+# FastAPI server
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+pydantic>=2.5.0
+
+# Image processing
+pillow>=10.0.0
+numpy>=1.24.0
+
+# Utilities
+python-multipart>=0.0.6
+
